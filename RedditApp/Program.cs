@@ -21,7 +21,7 @@ namespace RedditApp
         static string username = "USERNAME";
         static string password = "PASSWORD";
 
-        static string subreddit = "startups";
+        static string subreddit = "r/AI_Agents";
 
         static List<string> Keywords = new()
         {
