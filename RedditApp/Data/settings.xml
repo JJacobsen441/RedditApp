@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<settings>
+	<security>
+		<setting name="USER">xxxx</setting>
+		<setting name="PASS">xxxx</setting>
+	</security>
+</settings>
